@@ -18,7 +18,7 @@
 </a>
 &nbsp;
 <a href="https://github.com/MacroMaster101?tab=repositories">
-  <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-29-6e40c9?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Public repository count"/><!-- REPOS-BADGE:END -->
+  <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-31-6e40c9?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Public repository count"/><!-- REPOS-BADGE:END -->
 </a>
 
 <br/>
@@ -248,11 +248,11 @@ fun_fact: "I turn coffee into code and bugs into features ☕🐛"
 
 <!-- STATS:START -->
 <img src="https://img.shields.io/badge/Total_Stars-3-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Total stars earned across repositories: 3"/>
-<img src="https://img.shields.io/badge/Public_Repos-29-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Public repository count: 29"/>
-<img src="https://img.shields.io/badge/Commits_(Year)-1935-6e40c9?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Commits contributed this year: 1935"/>
-<img src="https://img.shields.io/badge/Pull_Requests-516-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Pull requests opened: 516"/>
-<img src="https://img.shields.io/badge/Current_Streak-31-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Current contribution streak in days: 31"/>
-<img src="https://img.shields.io/badge/Longest_Streak-31-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Longest contribution streak in days: 31"/>
+<img src="https://img.shields.io/badge/Public_Repos-31-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Public repository count: 31"/>
+<img src="https://img.shields.io/badge/Commits_(Year)-1940-6e40c9?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Commits contributed this year: 1940"/>
+<img src="https://img.shields.io/badge/Pull_Requests-518-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Pull requests opened: 518"/>
+<img src="https://img.shields.io/badge/Current_Streak-32-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Current contribution streak in days: 32"/>
+<img src="https://img.shields.io/badge/Longest_Streak-32-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Longest contribution streak in days: 32"/>
 <!-- STATS:END -->
 
 <br/>
@@ -260,12 +260,12 @@ fun_fact: "I turn coffee into code and bugs into features ☕🐛"
 <b>Most Used Languages</b>
 
 <!-- LANGS:START -->
-<img src="https://img.shields.io/badge/TypeScript-42.7%25-3178C6?style=for-the-badge&labelColor=0d1117&logo=typescript&logoColor=white" alt="TypeScript: 42.7 percent"/>
-<img src="https://img.shields.io/badge/JavaScript-20.1%25-F7DF1E?style=for-the-badge&labelColor=0d1117&logo=javascript&logoColor=black" alt="JavaScript: 20.1 percent"/>
-<img src="https://img.shields.io/badge/CSS-12.3%25-1572B6?style=for-the-badge&labelColor=0d1117&logo=css&logoColor=white" alt="CSS: 12.3 percent"/>
-<img src="https://img.shields.io/badge/Jupyter_Notebook-10.4%25-F37626?style=for-the-badge&labelColor=0d1117&logo=jupyter&logoColor=white" alt="Jupyter Notebook: 10.4 percent"/>
-<img src="https://img.shields.io/badge/C%23-3.4%25-8b949e?style=for-the-badge&labelColor=0d1117" alt="C#: 3.4 percent"/>
-<img src="https://img.shields.io/badge/Java-3.0%25-ED8B00?style=for-the-badge&labelColor=0d1117&logo=openjdk&logoColor=white" alt="Java: 3.0 percent"/>
+<img src="https://img.shields.io/badge/TypeScript-36.0%25-3178C6?style=for-the-badge&labelColor=0d1117&logo=typescript&logoColor=white" alt="TypeScript: 36.0 percent"/>
+<img src="https://img.shields.io/badge/Jupyter_Notebook-24.4%25-F37626?style=for-the-badge&labelColor=0d1117&logo=jupyter&logoColor=white" alt="Jupyter Notebook: 24.4 percent"/>
+<img src="https://img.shields.io/badge/JavaScript-16.9%25-F7DF1E?style=for-the-badge&labelColor=0d1117&logo=javascript&logoColor=black" alt="JavaScript: 16.9 percent"/>
+<img src="https://img.shields.io/badge/CSS-10.3%25-1572B6?style=for-the-badge&labelColor=0d1117&logo=css&logoColor=white" alt="CSS: 10.3 percent"/>
+<img src="https://img.shields.io/badge/C%23-2.9%25-8b949e?style=for-the-badge&labelColor=0d1117" alt="C#: 2.9 percent"/>
+<img src="https://img.shields.io/badge/Java-2.5%25-ED8B00?style=for-the-badge&labelColor=0d1117&logo=openjdk&logoColor=white" alt="Java: 2.5 percent"/>
 <!-- LANGS:END -->
 
 </div>
