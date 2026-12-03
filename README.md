@@ -14,7 +14,7 @@
 <img src="https://komarev.com/ghpvc/?username=MacroMaster101&style=for-the-badge&color=6e40c9&labelColor=0d1117&label=PROFILE+VIEWS" alt="Profile Views"/>
 &nbsp;
 <a href="https://github.com/MacroMaster101?tab=followers">
-  <!-- FOLLOWERS-BADGE:START --><img src="https://img.shields.io/badge/FOLLOWERS-5-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Follower count"/><!-- FOLLOWERS-BADGE:END -->
+  <!-- FOLLOWERS-BADGE:START --><img src="https://img.shields.io/badge/FOLLOWERS-6-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Follower count"/><!-- FOLLOWERS-BADGE:END -->
 </a>
 &nbsp;
 <a href="https://github.com/MacroMaster101?tab=repositories">
@@ -249,9 +249,9 @@ fun_fact: "I turn coffee into code and bugs into features ☕🐛"
 <!-- STATS:START -->
 <img src="https://img.shields.io/badge/Total_Stars-3-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Total stars earned across repositories: 3"/>
 <img src="https://img.shields.io/badge/Public_Repos-31-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Public repository count: 31"/>
-<img src="https://img.shields.io/badge/Commits_(Year)-1942-6e40c9?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Commits contributed this year: 1942"/>
-<img src="https://img.shields.io/badge/Pull_Requests-520-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Pull requests opened: 520"/>
-<img src="https://img.shields.io/badge/Current_Streak-2-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Current contribution streak in days: 2"/>
+<img src="https://img.shields.io/badge/Commits_(Year)-1943-6e40c9?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Commits contributed this year: 1943"/>
+<img src="https://img.shields.io/badge/Pull_Requests-521-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Pull requests opened: 521"/>
+<img src="https://img.shields.io/badge/Current_Streak-3-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Current contribution streak in days: 3"/>
 <img src="https://img.shields.io/badge/Longest_Streak-32-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Longest contribution streak in days: 32"/>
 <!-- STATS:END -->
 
