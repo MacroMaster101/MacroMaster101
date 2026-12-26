@@ -211,11 +211,11 @@ fun_fact: "I turn coffee into code and bugs into features ☕🐛"
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
+| [**discord-youtube-status-bot**](https://github.com/MacroMaster101/discord-youtube-status-bot) | 🌐 HTML | Discord bot that posts a YouTube channel's uploads and live streams, shows live channel stats in its… |
 | [**Brakmasra**](https://github.com/MacroMaster101/Brakmasra) | 🔷 TypeScript | Official BRAKMASRA merchandise storefront. A high-performance, dark-luxury e-commerce platform built with… |
 | [**kavisha_portfolio-V2**](https://github.com/MacroMaster101/kavisha_portfolio-V2) | 🔷 TypeScript | Interactive software engineering & AI portfolio built with React 19, TypeScript, Vite, Tailwind CSS and… |
 | [**Stremio_Discord_Rich_Presence**](https://github.com/MacroMaster101/Stremio_Discord_Rich_Presence) | 🟨 JavaScript | 🍿 Lightweight Windows tray app that shows what you're watching on Stremio as Discord Rich Presence — with… |
 | [**astrapair**](https://github.com/MacroMaster101/astrapair) | 🔷 TypeScript | AstraPair — a couples-first astrology platform for birth charts, compatibility insights, and AI-powered… |
-| [**discord_music_bot**](https://github.com/MacroMaster101/discord_music_bot) | 🟨 JavaScript | 🎵 Self-hosted Discord music bot with yt-dlp playback, interactive controls, queue management, a web… |
 
 <!-- RECENT-REPOS:END -->
 
@@ -249,9 +249,9 @@ fun_fact: "I turn coffee into code and bugs into features ☕🐛"
 <!-- STATS:START -->
 <img src="https://img.shields.io/badge/Total_Stars-3-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Total stars earned across repositories: 3"/>
 <img src="https://img.shields.io/badge/Public_Repos-31-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Public repository count: 31"/>
-<img src="https://img.shields.io/badge/Commits_(Year)-2030-6e40c9?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Commits contributed this year: 2030"/>
-<img src="https://img.shields.io/badge/Pull_Requests-594-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Pull requests opened: 594"/>
-<img src="https://img.shields.io/badge/Current_Streak-16-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Current contribution streak in days: 16"/>
+<img src="https://img.shields.io/badge/Commits_(Year)-2066-6e40c9?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Commits contributed this year: 2066"/>
+<img src="https://img.shields.io/badge/Pull_Requests-614-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Pull requests opened: 614"/>
+<img src="https://img.shields.io/badge/Current_Streak-17-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Current contribution streak in days: 17"/>
 <img src="https://img.shields.io/badge/Longest_Streak-32-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Longest contribution streak in days: 32"/>
 <!-- STATS:END -->
 
@@ -260,10 +260,10 @@ fun_fact: "I turn coffee into code and bugs into features ☕🐛"
 <b>Most Used Languages</b>
 
 <!-- LANGS:START -->
-<img src="https://img.shields.io/badge/TypeScript-37.1%25-3178C6?style=for-the-badge&labelColor=0d1117&logo=typescript&logoColor=white" alt="TypeScript: 37.1 percent"/>
-<img src="https://img.shields.io/badge/Jupyter_Notebook-23.9%25-F37626?style=for-the-badge&labelColor=0d1117&logo=jupyter&logoColor=white" alt="Jupyter Notebook: 23.9 percent"/>
-<img src="https://img.shields.io/badge/JavaScript-16.5%25-F7DF1E?style=for-the-badge&labelColor=0d1117&logo=javascript&logoColor=black" alt="JavaScript: 16.5 percent"/>
-<img src="https://img.shields.io/badge/CSS-10.3%25-1572B6?style=for-the-badge&labelColor=0d1117&logo=css&logoColor=white" alt="CSS: 10.3 percent"/>
+<img src="https://img.shields.io/badge/TypeScript-37.5%25-3178C6?style=for-the-badge&labelColor=0d1117&logo=typescript&logoColor=white" alt="TypeScript: 37.5 percent"/>
+<img src="https://img.shields.io/badge/Jupyter_Notebook-23.7%25-F37626?style=for-the-badge&labelColor=0d1117&logo=jupyter&logoColor=white" alt="Jupyter Notebook: 23.7 percent"/>
+<img src="https://img.shields.io/badge/JavaScript-16.4%25-F7DF1E?style=for-the-badge&labelColor=0d1117&logo=javascript&logoColor=black" alt="JavaScript: 16.4 percent"/>
+<img src="https://img.shields.io/badge/CSS-10.2%25-1572B6?style=for-the-badge&labelColor=0d1117&logo=css&logoColor=white" alt="CSS: 10.2 percent"/>
 <img src="https://img.shields.io/badge/C%23-2.8%25-8b949e?style=for-the-badge&labelColor=0d1117" alt="C#: 2.8 percent"/>
 <img src="https://img.shields.io/badge/Java-2.4%25-ED8B00?style=for-the-badge&labelColor=0d1117&logo=openjdk&logoColor=white" alt="Java: 2.4 percent"/>
 <!-- LANGS:END -->
