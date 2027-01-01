@@ -18,7 +18,7 @@
 </a>
 &nbsp;
 <a href="https://github.com/MacroMaster101?tab=repositories">
-  <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-31-6e40c9?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Public repository count"/><!-- REPOS-BADGE:END -->
+  <!-- REPOS-BADGE:START --><img src="https://img.shields.io/badge/REPOS-32-6e40c9?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Public repository count"/><!-- REPOS-BADGE:END -->
 </a>
 
 <br/>
@@ -211,11 +211,11 @@ fun_fact: "I turn coffee into code and bugs into features ☕🐛"
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
+| [**Brakmasra**](https://github.com/MacroMaster101/Brakmasra) | 🔷 TypeScript | Official BRAKMASRA merchandise storefront. A high-performance, dark-luxury e-commerce platform built with… |
 | [**kavisha_portfolio-V2**](https://github.com/MacroMaster101/kavisha_portfolio-V2) | 🔷 TypeScript | Interactive software engineering & AI portfolio built with React 19, TypeScript, Vite, Tailwind CSS and… |
+| [**ayubo-travel**](https://github.com/MacroMaster101/ayubo-travel) | • | A modern Sri Lankan tourism and travel booking platform for discovering destinations, exploring authentic… |
 | [**just-for-fun-website**](https://github.com/MacroMaster101/just-for-fun-website) | 🔷 TypeScript | Official web hub for the Just For Fun (J4FN) Sri Lankan gaming crew: live YouTube feed, squad profiles,… |
 | [**discord_music_bot**](https://github.com/MacroMaster101/discord_music_bot) | 🟨 JavaScript | 🎵 Self-hosted Discord music bot with yt-dlp playback, interactive controls, queue management, a web… |
-| [**discord-youtube-status-bot**](https://github.com/MacroMaster101/discord-youtube-status-bot) | 🌐 HTML | Discord bot that posts a YouTube channel's uploads and live streams, shows live channel stats in its… |
-| [**Brakmasra**](https://github.com/MacroMaster101/Brakmasra) | 🔷 TypeScript | Official BRAKMASRA merchandise storefront. A high-performance, dark-luxury e-commerce platform built with… |
 
 <!-- RECENT-REPOS:END -->
 
@@ -248,10 +248,10 @@ fun_fact: "I turn coffee into code and bugs into features ☕🐛"
 
 <!-- STATS:START -->
 <img src="https://img.shields.io/badge/Total_Stars-4-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Total stars earned across repositories: 4"/>
-<img src="https://img.shields.io/badge/Public_Repos-31-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Public repository count: 31"/>
-<img src="https://img.shields.io/badge/Commits_(Year)-2079-6e40c9?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Commits contributed this year: 2079"/>
-<img src="https://img.shields.io/badge/Pull_Requests-622-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Pull requests opened: 622"/>
-<img src="https://img.shields.io/badge/Current_Streak-21-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Current contribution streak in days: 21"/>
+<img src="https://img.shields.io/badge/Public_Repos-32-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Public repository count: 32"/>
+<img src="https://img.shields.io/badge/Commits_(Year)-2090-6e40c9?style=for-the-badge&labelColor=0d1117&logo=git&logoColor=white" alt="Commits contributed this year: 2090"/>
+<img src="https://img.shields.io/badge/Pull_Requests-627-6e40c9?style=for-the-badge&labelColor=0d1117&logo=github&logoColor=white" alt="Pull requests opened: 627"/>
+<img src="https://img.shields.io/badge/Current_Streak-22-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Current contribution streak in days: 22"/>
 <img src="https://img.shields.io/badge/Longest_Streak-32-6e40c9?style=for-the-badge&labelColor=0d1117" alt="Longest contribution streak in days: 32"/>
 <!-- STATS:END -->
 
@@ -261,9 +261,9 @@ fun_fact: "I turn coffee into code and bugs into features ☕🐛"
 
 <!-- LANGS:START -->
 <img src="https://img.shields.io/badge/TypeScript-38.2%25-3178C6?style=for-the-badge&labelColor=0d1117&logo=typescript&logoColor=white" alt="TypeScript: 38.2 percent"/>
-<img src="https://img.shields.io/badge/Jupyter_Notebook-23.2%25-F37626?style=for-the-badge&labelColor=0d1117&logo=jupyter&logoColor=white" alt="Jupyter Notebook: 23.2 percent"/>
-<img src="https://img.shields.io/badge/JavaScript-16.1%25-F7DF1E?style=for-the-badge&labelColor=0d1117&logo=javascript&logoColor=black" alt="JavaScript: 16.1 percent"/>
-<img src="https://img.shields.io/badge/CSS-10.8%25-1572B6?style=for-the-badge&labelColor=0d1117&logo=css&logoColor=white" alt="CSS: 10.8 percent"/>
+<img src="https://img.shields.io/badge/Jupyter_Notebook-23.1%25-F37626?style=for-the-badge&labelColor=0d1117&logo=jupyter&logoColor=white" alt="Jupyter Notebook: 23.1 percent"/>
+<img src="https://img.shields.io/badge/JavaScript-16.0%25-F7DF1E?style=for-the-badge&labelColor=0d1117&logo=javascript&logoColor=black" alt="JavaScript: 16.0 percent"/>
+<img src="https://img.shields.io/badge/CSS-10.7%25-1572B6?style=for-the-badge&labelColor=0d1117&logo=css&logoColor=white" alt="CSS: 10.7 percent"/>
 <img src="https://img.shields.io/badge/C%23-2.7%25-8b949e?style=for-the-badge&labelColor=0d1117" alt="C#: 2.7 percent"/>
 <img src="https://img.shields.io/badge/Java-2.4%25-ED8B00?style=for-the-badge&labelColor=0d1117&logo=openjdk&logoColor=white" alt="Java: 2.4 percent"/>
 <!-- LANGS:END -->
